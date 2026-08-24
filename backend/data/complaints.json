@@ -1,0 +1,577 @@
+[
+  {
+    "ticketId": "CIVIC-20260824-CAB610",
+    "category": "Traffic Jam",
+    "title": "Heavy Bottleneck & Signal Malfunction",
+    "description": "Traffic light not cycling green properly on north-bound lane. Massive gridlock stretching across 2 kilometers. Commuters stuck.",
+    "location": {
+      "address": "Cyber City , Sector 28, Expressway Junction",
+      "landmark": " Metro Gate 3",
+      "coordinates": {
+        "lat": 28.4595,
+        "lng": 77.0266
+      },
+      "zone": "North District"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Pending",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": null,
+      "actionTaken": null,
+      "updatedAt": null
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-24T18:15:48.591Z"
+      }
+    ],
+    "createdAt": "2026-08-24T18:15:48.591Z",
+    "updatedAt": "2026-08-24T18:15:48.591Z"
+  },
+  {
+    "ticketId": "CIVIC-20260824-6C8162",
+    "category": "Traffic Jam",
+    "title": "Heavy Bottleneck & Signal Malfunction",
+    "description": "Traffic light not cycling green properly on north-bound lane. Massive gridlock stretching across 2 kilometers. Commuters stuck.",
+    "location": {
+      "address": "Cyber City Underpass, Sector 29, Expressway Junction",
+      "landmark": "Near Pillar 142, Metro Gate 3",
+      "coordinates": {
+        "lat": 28.4595,
+        "lng": 77.0266
+      },
+      "zone": "North District"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Under Review",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": "Civic Authority",
+      "actionTaken": null,
+      "updatedAt": "2026-08-24T17:53:11.218Z"
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-24T17:52:07.849Z"
+      },
+      {
+        "status": "Under Review",
+        "remarks": "Status updated to Under Review",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-24T17:53:11.218Z"
+      }
+    ],
+    "createdAt": "2026-08-24T17:52:07.849Z",
+    "updatedAt": "2026-08-24T17:53:11.218Z"
+  },
+  {
+    "ticketId": "CIVIC-20260818-8CE51E",
+    "category": "Traffic Jam",
+    "title": "Heavy Bottleneck & Signal Malfunction",
+    "description": "Traffic light not cycling green properly on north-bound lane. Massive gridlock stretching across 2 kilometers. Commuters stuck.",
+    "location": {
+      "address": "Cyber City Underpass, Sector 29, Expressway Junction",
+      "landmark": "Near Pillar 142, Metro Gate 3",
+      "coordinates": {
+        "lat": 28.4595,
+        "lng": 77.0266
+      },
+      "zone": "North District"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Resolved",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": "Civic Authority",
+      "actionTaken": null,
+      "updatedAt": "2026-08-18T05:52:23.857Z"
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-18T05:51:29.804Z"
+      },
+      {
+        "status": "Under Review",
+        "remarks": "Status updated to Under Review",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-18T05:52:00.742Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Status updated to Resolved",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-18T05:52:23.857Z"
+      }
+    ],
+    "createdAt": "2026-08-18T05:51:29.804Z",
+    "updatedAt": "2026-08-18T05:52:23.857Z"
+  },
+  {
+    "ticketId": "CIVIC-20260818-FB67CE",
+    "category": "Traffic Jam",
+    "title": "major bottleneck",
+    "description": "lane obstruction",
+    "location": {
+      "address": "Cyber City Underpass, Sector 29, Expressway Junction",
+      "landmark": "Near Pillar 142, Metro Gate 3",
+      "coordinates": {
+        "lat": 28.4595,
+        "lng": 77.0266
+      },
+      "zone": "North District"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Resolved",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": "Civic Authority",
+      "actionTaken": null,
+      "updatedAt": "2026-08-17T20:17:05.384Z"
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T20:15:21.204Z"
+      },
+      {
+        "status": "Under Review",
+        "remarks": "Status updated to Under Review",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:15:59.598Z"
+      },
+      {
+        "status": "In Progress",
+        "remarks": "Status updated to In Progress",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:16:25.400Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Status updated to Resolved",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:17:05.384Z"
+      }
+    ],
+    "createdAt": "2026-08-17T20:15:21.204Z",
+    "updatedAt": "2026-08-17T20:17:05.384Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-E17371",
+    "category": "Water Logging / Drainage",
+    "title": "Water logging and traffic block",
+    "description": "Severe rainwater accumulation blocking the intersection",
+    "location": {
+      "address": "Ring Road underpass",
+      "landmark": "Underpass junction"
+    },
+    "urgency": "High",
+    "evidence": [
+      {
+        "filename": "traffic_jam_photo-1786956599098-664642.jpg",
+        "originalName": "traffic_jam_photo.jpg",
+        "fileType": "photo",
+        "mimetype": "image/jpeg",
+        "size": 25,
+        "url": "/uploads/traffic_jam_photo-1786956599098-664642.jpg"
+      },
+      {
+        "filename": "citizen_voice_note-1786956599099-329577.mp3",
+        "originalName": "citizen_voice_note.mp3",
+        "fileType": "audio",
+        "mimetype": "audio/mpeg",
+        "size": 28,
+        "url": "/uploads/citizen_voice_note-1786956599099-329577.mp3"
+      }
+    ],
+    "status": "Pending",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": null,
+      "actionTaken": null,
+      "updatedAt": null
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T08:49:59.102Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:49:59.102Z",
+    "updatedAt": "2026-08-17T08:49:59.102Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-BB4FE4",
+    "category": "Streetlight Outage",
+    "title": "Streetlight non-functional on 5th Avenue",
+    "description": "The pole #SL-102 has been dark for 3 consecutive nights.",
+    "location": {
+      "address": "5th Avenue & Elm St corner",
+      "landmark": "Opposite Community Library"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Resolved",
+    "authorityFeedback": {
+      "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+      "authorityName": "City Electricity Dept",
+      "actionTaken": "Bulb replacement and circuit test",
+      "updatedAt": "2026-08-17T08:49:59.104Z"
+    },
+    "contactInfo": {
+      "name": "Jane Doe",
+      "phone": "+91-9898989898",
+      "email": null
+    },
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Jane Doe",
+        "timestamp": "2026-08-17T08:49:59.093Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+        "updatedBy": "City Electricity Dept",
+        "actionTaken": "Bulb replacement and circuit test",
+        "timestamp": "2026-08-17T08:49:59.104Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:49:59.093Z",
+    "updatedAt": "2026-08-17T08:49:59.104Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-1362E4",
+    "category": "Water Logging / Drainage",
+    "title": "Water logging and traffic block",
+    "description": "Severe rainwater accumulation blocking the intersection",
+    "location": {
+      "address": "Ring Road underpass",
+      "landmark": "Underpass junction"
+    },
+    "urgency": "High",
+    "evidence": [
+      {
+        "filename": "traffic_jam_photo-1786956366843-680817.jpg",
+        "originalName": "traffic_jam_photo.jpg",
+        "fileType": "photo",
+        "mimetype": "image/jpeg",
+        "size": 25,
+        "url": "/uploads/traffic_jam_photo-1786956366843-680817.jpg"
+      },
+      {
+        "filename": "citizen_voice_note-1786956366843-609182.mp3",
+        "originalName": "citizen_voice_note.mp3",
+        "fileType": "audio",
+        "mimetype": "audio/mpeg",
+        "size": 28,
+        "url": "/uploads/citizen_voice_note-1786956366843-609182.mp3"
+      }
+    ],
+    "status": "Pending",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": null,
+      "actionTaken": null,
+      "updatedAt": null
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T08:46:06.844Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:46:06.844Z",
+    "updatedAt": "2026-08-17T08:46:06.844Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-485AEB",
+    "category": "Streetlight Outage",
+    "title": "Streetlight non-functional on 5th Avenue",
+    "description": "The pole #SL-102 has been dark for 3 consecutive nights.",
+    "location": {
+      "address": "5th Avenue & Elm St corner",
+      "landmark": "Opposite Community Library"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Resolved",
+    "authorityFeedback": {
+      "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+      "authorityName": "City Electricity Dept",
+      "actionTaken": "Bulb replacement and circuit test",
+      "updatedAt": "2026-08-17T08:46:06.846Z"
+    },
+    "contactInfo": {
+      "name": "Jane Doe",
+      "phone": "+91-9898989898",
+      "email": null
+    },
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Jane Doe",
+        "timestamp": "2026-08-17T08:46:06.839Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+        "updatedBy": "City Electricity Dept",
+        "actionTaken": "Bulb replacement and circuit test",
+        "timestamp": "2026-08-17T08:46:06.846Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:46:06.839Z",
+    "updatedAt": "2026-08-17T08:46:06.846Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-734E65",
+    "category": "Water Logging / Drainage",
+    "title": "Water logging and traffic block",
+    "description": "Severe rainwater accumulation blocking the intersection",
+    "location": {
+      "address": "Ring Road underpass",
+      "landmark": "Underpass junction"
+    },
+    "urgency": "High",
+    "evidence": [
+      {
+        "filename": "traffic_jam_photo-1786956347909-600101.jpg",
+        "originalName": "traffic_jam_photo.jpg",
+        "fileType": "photo",
+        "mimetype": "image/jpeg",
+        "size": 25,
+        "url": "/uploads/traffic_jam_photo-1786956347909-600101.jpg"
+      },
+      {
+        "filename": "citizen_voice_note-1786956347909-911883.mp3",
+        "originalName": "citizen_voice_note.mp3",
+        "fileType": "audio",
+        "mimetype": "audio/mpeg",
+        "size": 28,
+        "url": "/uploads/citizen_voice_note-1786956347909-911883.mp3"
+      }
+    ],
+    "status": "Pending",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": null,
+      "actionTaken": null,
+      "updatedAt": null
+    },
+    "contactInfo": null,
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T08:45:47.910Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:45:47.910Z",
+    "updatedAt": "2026-08-17T08:45:47.910Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-18C6D0",
+    "category": "Streetlight Outage",
+    "title": "Streetlight non-functional on 5th Avenue",
+    "description": "The pole #SL-102 has been dark for 3 consecutive nights.",
+    "location": {
+      "address": "5th Avenue & Elm St corner",
+      "landmark": "Opposite Community Library"
+    },
+    "urgency": "Medium",
+    "evidence": [],
+    "status": "Resolved",
+    "authorityFeedback": {
+      "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+      "authorityName": "City Electricity Dept",
+      "actionTaken": "Bulb replacement and circuit test",
+      "updatedAt": "2026-08-17T08:45:47.914Z"
+    },
+    "contactInfo": {
+      "name": "Jane Doe",
+      "phone": "+91-9898989898",
+      "email": null
+    },
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint registered by citizen",
+        "updatedBy": "Jane Doe",
+        "timestamp": "2026-08-17T08:45:47.904Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Electrician team replaced LED bulb and checked power supply lines.",
+        "updatedBy": "City Electricity Dept",
+        "actionTaken": "Bulb replacement and circuit test",
+        "timestamp": "2026-08-17T08:45:47.914Z"
+      }
+    ],
+    "createdAt": "2026-08-17T08:45:47.904Z",
+    "updatedAt": "2026-08-17T08:45:47.914Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-A100",
+    "category": "Pothole & Road Hazard",
+    "title": "Deep pothole causing vehicle tire damage near Metro Station",
+    "description": "A 2-foot wide deep pothole has opened up on the westbound lane right outside Metro Exit 3. Multiple two-wheelers have skidded in the rain.",
+    "location": {
+      "address": "MG Road, Opposite Metro Station Exit 3, Central Ward",
+      "latitude": 12.9716,
+      "longitude": 77.5946,
+      "landmark": "Metro Station Exit 3"
+    },
+    "urgency": "High",
+    "evidence": [
+      {
+        "filename": "sample_pothole_1.jpg",
+        "originalName": "pothole_damage.jpg",
+        "fileType": "photo",
+        "mimetype": "image/jpeg",
+        "size": 1048576,
+        "url": "/uploads/sample_pothole_1.jpg"
+      }
+    ],
+    "status": "In Progress",
+    "authorityFeedback": {
+      "remarks": "Field inspection completed. Road repair crew scheduled for asphalt filling tonight between 11 PM and 3 AM.",
+      "authorityName": "Municipal Road Works Division",
+      "actionTaken": "Inspection dispatched & work order issued #RW-8821",
+      "updatedAt": "2026-08-17T11:30:00.000Z"
+    },
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint submitted by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T09:15:00.000Z"
+      },
+      {
+        "status": "In Progress",
+        "remarks": "Field inspection completed. Road repair crew scheduled for asphalt filling tonight between 11 PM and 3 AM.",
+        "updatedBy": "Municipal Road Works Division",
+        "timestamp": "2026-08-17T11:30:00.000Z"
+      }
+    ],
+    "contactInfo": {
+      "name": "Rohit Sharma",
+      "phone": "+91-9876543210",
+      "email": "rohit.s@example.com"
+    },
+    "createdAt": "2026-08-17T09:15:00.000Z",
+    "updatedAt": "2026-08-17T11:30:00.000Z"
+  },
+  {
+    "ticketId": "CIVIC-20260817-B200",
+    "category": "Traffic Signal Failure",
+    "title": "Traffic lights malfunctioning at 4-way crossroad",
+    "description": "All signal lights are stuck in flashing yellow mode causing severe traffic congestion and near-collisions during peak hours.",
+    "location": {
+      "address": "4th Main & 12th Cross Junction, Indiranagar",
+      "latitude": 12.9783,
+      "longitude": 77.6408,
+      "landmark": "Near City Bank ATM"
+    },
+    "urgency": "Emergency",
+    "evidence": [],
+    "status": "In Progress",
+    "authorityFeedback": {
+      "remarks": null,
+      "authorityName": "Civic Authority",
+      "actionTaken": null,
+      "updatedAt": "2026-08-24T18:04:57.484Z"
+    },
+    "history": [
+      {
+        "status": "Pending",
+        "remarks": "Complaint submitted by citizen",
+        "updatedBy": "Citizen",
+        "timestamp": "2026-08-17T13:45:00.000Z"
+      },
+      {
+        "status": "Under Review",
+        "remarks": "Status updated to Under Review",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T17:52:45.540Z"
+      },
+      {
+        "status": "In Progress",
+        "remarks": "Status updated to In Progress",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:11:11.034Z"
+      },
+      {
+        "status": "Resolved",
+        "remarks": "Status updated to Resolved",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:11:13.708Z"
+      },
+      {
+        "status": "In Progress",
+        "remarks": "Status updated to In Progress",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-17T20:11:16.919Z"
+      },
+      {
+        "status": "Pending",
+        "remarks": "Status updated to Pending",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-24T18:04:53.072Z"
+      },
+      {
+        "status": "In Progress",
+        "remarks": "Status updated to In Progress",
+        "updatedBy": "Civic Authority",
+        "actionTaken": null,
+        "timestamp": "2026-08-24T18:04:57.484Z"
+      }
+    ],
+    "contactInfo": {
+      "name": "Ananya Iyer",
+      "phone": "+91-9123456780",
+      "email": "ananya.i@example.com"
+    },
+    "createdAt": "2026-08-17T13:45:00.000Z",
+    "updatedAt": "2026-08-24T18:04:57.484Z"
+  }
+]
